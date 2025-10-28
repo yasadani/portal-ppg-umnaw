@@ -1,0 +1,14 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Custom styles */
+:root{
+  --umn-green: #3aa84f;
+}
+
+.btn-umn {
+  @apply inline-flex items-center px-4 py-2 rounded-md font-semibold;
+  background-color: var(--umn-green);
+  color: white;
+}
